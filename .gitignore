@@ -1,0 +1,39 @@
+# Xilinx Vivado build artifacts
+*.jou
+*.log
+*.str
+*.xpr
+*.bit
+*.bin
+*.ltx
+*.dcp
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.srcs/
+.Xil/
+vivado_project/
+
+# Simulation outputs (Icarus Verilog / Verilator / GTKWave)
+*.vvp
+*.vcd
+*.fst
+*.ghw
+sim_build/
+obj_dir/
+
+# Firmware build artifacts
+firmware/*.o
+firmware/*.elf
+firmware/*.map
+firmware/build/
+
+# Python / OS / Editor
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

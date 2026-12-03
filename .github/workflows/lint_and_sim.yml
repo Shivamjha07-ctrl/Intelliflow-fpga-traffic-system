@@ -1,0 +1,19 @@
+name: RTL Unit Simulation & Checks
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  simulate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Icarus Verilog
+        run: sudo apt-get update && sudo apt-get install -y iverilog
+      - name: Normalize RTL Extensions
+        run: python3 scripts/normalize_extensions.py --out build/rtl_normalized
+      - name: Run Unit Testbenches
+        run: make sim-unit
